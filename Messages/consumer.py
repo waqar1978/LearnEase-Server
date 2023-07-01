@@ -62,4 +62,3 @@ class MessageConsumer(AsyncJsonWebsocketConsumer):
         await self.send_json({
             'message': message
         })
-
